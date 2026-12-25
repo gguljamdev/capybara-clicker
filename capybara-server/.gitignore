@@ -1,0 +1,7 @@
+# 비밀 값
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
